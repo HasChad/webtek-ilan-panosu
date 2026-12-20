@@ -1,7 +1,7 @@
 # Staj ve İş İlanı Panosu
 
 **Ad Soyad:** Harun Yahya Akbulut
-**Site:** https://HasChad.github.io/webtek-ilan-panosu/
+**Site:** https://haschad.github.io/webtek-ilan-panosu/
 
 ## Adımlar
 - **Adım 0:** GitHub'da `webtek-ilan-panosu` deposunu açtım, Pages'i main / root olarak etkinleştirdim.
